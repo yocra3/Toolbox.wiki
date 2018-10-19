@@ -46,10 +46,10 @@
 
 ### Chromosomal inversions
 
-[Overview](Inversions_main)
-20. [Genotype inversions](Genotype_inversions)
-21. [Run inversion meQTL](inversionmeQTL)
-22. [Run inversion GWAS](inversionGWAS)
+[Overview](Chromosomal-inversions-analysis)
+20. [Genotype inversions](Genotype-inversions)
+21. [Run inversion meQTL](inversion-meQTL)
+22. [Run inversion GWAS](inversion-GWAS)
 
 
 ### Future ideas
