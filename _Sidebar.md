@@ -47,6 +47,7 @@
 ### Chromosomal inversions
 
 [Overview](Chromosomal-inversions-analysis)
+
 20. [Genotype inversions](Genotype-inversions)
 21. [Run inversion meQTL](inversion-meQTL)
 22. [Run inversion GWAS](inversion-GWAS)
